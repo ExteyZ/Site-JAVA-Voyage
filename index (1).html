@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculateur Simple</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mon Calculateur</h1>
+    
+    <div class="item">
+        <input type="checkbox" id="pasteque" value="5" onchange="calculer()">
+        <label>Pastèque - 5$</label>
+    </div>
+    
+    <div class="item">
+        <input type="checkbox" id="banane" value="10" onchange="calculer()">
+        <label>Banane - 10$</label>
+    </div>
+    
+    <div class="item">
+        <input type="checkbox" id="pomme" value="7" onchange="calculer()">
+        <label>Pomme - 7$</label>
+    </div>
+    
+    <h2>Total: <span id="total">0</span>$</h2>
+    
+    <button onclick="reset()">Réinitialiser</button>
+    
+    <script src="script.js"></script>
+</body>
+</html>

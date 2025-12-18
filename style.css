@@ -1,0 +1,42 @@
+h1 {
+    color: rgb(141, 4, 4);
+    text-align: center;
+}
+
+/* Style de chaque item */
+.item {
+    background-color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+/* Style du total */
+h2 {
+    color: green;
+    text-align: center;
+    font-size: 30px;
+}
+
+/* Style du bouton */
+button {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+button:hover {
+    background-color: darkred;
+}
+
+body {
+    background-image: url('istockphoto-1272587212-612x612.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: 1px;
+}
